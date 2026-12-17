@@ -30,4 +30,11 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 - quint-t.github.io/Every-Noise-at-Once
 - musicmap.info
 
+# Reading
 
+- Goodreads.com
+- thenewinquiry.com
+- aeon.co
+- bookofthrees.com
+- hathitrust.org
+- libraryofbabel.info
