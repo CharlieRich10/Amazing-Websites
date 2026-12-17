@@ -38,3 +38,13 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 - bookofthrees.com
 - hathitrust.org
 - libraryofbabel.info
+
+# Creative
+
+- arkivism.com/explore
+- archive.org/details/magazine_rack
+- https://www.fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf
+- archivepdf.net
+- annualreport.gallery
+- pexels.com
+
