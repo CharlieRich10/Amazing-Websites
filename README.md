@@ -7,13 +7,13 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 
 # Editing Tools
 
-- photopea.com - A free online photoshop alternative which even supports .psd files
+- photopea.com - A free online photoshop alternative which even supports .psd files.
 
 - ilovepdf.com - Free online PDF editor that's actually good.
 
 # Customisation
 
-- wallrice.xyz - Colourises wallpapers with your own colour pallette
+- wallrice.xyz - Colourises wallpapers with your own colour palette.
 
 # Piracy
 
@@ -24,27 +24,42 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 
 # Music
 
-- radio.garden
-- poolsuite.net
-- radiooooo.com
-- quint-t.github.io/Every-Noise-at-Once
-- musicmap.info
+- radio.garden - Listen to internet radio worldwide.
+
+- poolsuite.net - Retro summer radio.
+  
+- radiooooo.com - Human curated music discovery, browse tracks by country and era.
+
+- quint-t.github.io/Every-Noise-at-Once - A fun list of music from every genre.
+
+- musicmap.info - Interactive visual history for popular music genres.
 
 # Reading
 
-- Goodreads.com
-- thenewinquiry.com
-- aeon.co
-- bookofthrees.com
-- hathitrust.org
-- libraryofbabel.info
+- Goodreads.com - Book discovery and tracking, similar to letterboxd
+
+- thenewinquiry.com - online magazine of cultural and literary criticism [1]
+
+- aeon.co - Magazine publishing long form essays and short documentaries.
+
+- www.bookofthrees.com/ - Online reference database and encyclopedia.
+
+- hathitrust.org - Collaboration of academic and research libraries.
+
+- libraryofbabel.info - An endless library that holds every possible combination of characters.
 
 # Creative
 
-- arkivism.com/explore
-- archive.org/details/magazine_rack
-- https://www.fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf
-- archivepdf.net
-- annualreport.gallery
-- pexels.com
+- arkivism.com/explore - Public domain images.
 
+- archive.org/details/magazine_rack - Internet archive magazine rack.
+
+- https://www.fredgriffinart.com/GRAPHICDESIGN/WhereToPutTheCow.pdf - A guide to composition.
+
+- archivepdf.net - Archive fashion platform.
+
+- annualreport.gallery - Archive of corporate annual report designs.
+
+- pexels.com - Free stock photos and videos.
+
+[1] - taken from wikipedia
