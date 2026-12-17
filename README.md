@@ -11,16 +11,12 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 
 - ilovepdf.com - Free online PDF editor that's actually good.
 
+- smallpdf.com - Another good online PDF editor.
+
 # Customisation
 
 - wallrice.xyz - Colourises wallpapers with your own colour palette.
-
-# Piracy
-
-- nyaa.si - Anime movie and TV torrents.
-
-- monkrus.ws - Adobe and Microsoft software torrents.
-
+- linuxswitch.us/ricing/ - Linux ricing gallery (AI Website).
 
 # Music
 
