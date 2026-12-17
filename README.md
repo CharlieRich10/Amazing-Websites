@@ -20,3 +20,14 @@ Here's my personal list of useful / cool websites I've been collecting for a whi
 - nyaa.si - Anime movie and TV torrents.
 
 - monkrus.ws - Adobe and Microsoft software torrents.
+
+
+# Music
+
+- radio.garden
+- poolsuite.net
+- radiooooo.com
+- quint-t.github.io/Every-Noise-at-Once
+- musicmap.info
+
+
